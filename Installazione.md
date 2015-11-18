@@ -22,3 +22,15 @@ Per i servizi e' stato impostato il VIP (per il momento): 10.101.32.15
 10.101.7.0 e la rete per ceph
 
 Le macchine sono tre per gli hyper, puppet master, controller e RHMK per ogni proxmox
+
+sul ocp-pve2 ci sono 
+
+per i nodi su proxmox
+storage net v59
+vlan-65 eth4
+vrbr0 eth3
+vrbr1 su bond0 netv59 (filesystem)
+vrbr0 che va su eth0
+
+come disco 50 GB, 4 core e 8196 come memoria
+
