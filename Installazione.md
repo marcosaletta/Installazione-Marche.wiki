@@ -27,10 +27,29 @@ sul ocp-pve2 ci sono
 
 per i nodi su proxmox
 storage net v59
-vlan-65 eth4
-vrbr0 eth3
-vrbr1 su bond0 netv59 (filesystem)
-vrbr0 che va su eth0
 
+vbr0 eth3
+vrb1 eth1
+vrbr2 eth4
+vrbr3 eth0 10.101.32 (mettiamo solo questa da proxmox poi da dentro sistemo le altre, con la 32 ho accesso a internet)
 come disco 50 GB, 4 core e 8196 come memoria
+
+RHMK sono 200 GB
+
+pve1 2 controller e 1 RHMK
+pve2 
+
+
+10.101.32.1 gateway
+10.101.12.10 dns
+10.101.12.49 ntp
+domain nam nessuno
+
+
+
+IP controller 46 e 47
+
+
+
+librarian per le dipendenze
 
