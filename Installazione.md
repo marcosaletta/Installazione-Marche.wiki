@@ -53,3 +53,13 @@ IP controller 46 e 47
 
 librarian per le dipendenze
 
+se lascio start su non per puppet non mi controlla se sono coerente alla configurazione iniziale, altrimenti imposti io quante volte al giorno fa il check.
+
+
+
+
+manifest site.pp con la definizione dei nodi
+hieradata/common.yaml con i parametri comuni
+
+
+rabbit utilizza gli host name e non gli ip, per cui dobbiamo configurare /etc/hosts con i nomi per la 34 in modo da poter utilizzare quelli
