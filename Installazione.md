@@ -6,7 +6,7 @@ Tutte le interfacce sulla rete 34 devono chiamarsi allo stesso modo siccome sono
 
 PWD per le macchine: 0CPr3gion3
 
-http://10.101.32.25:8006 per acesso alla GUI di proxmox, le due macchine sono 25 26
+http://10.101.32.25:8006 per acesso alla GUI di proxmox, le due macchine sono 24 (ocp-pve1) 25 (ocp-pve2)
 
 Al momento la rete 66 per tunnel gre al momento non serve 
 
@@ -20,3 +20,5 @@ Per i servizi e' stato impostato il VIP (per il momento): 10.101.32.15
 **NOTA** Il bonding al momento non funziona, il 34 e' sulla eth1 semplicemente.
 
 10.101.7.0 e la rete per ceph
+
+Le macchine sono tre per gli hyper, puppet master, controller e RHMK per ogni proxmox
