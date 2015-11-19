@@ -63,3 +63,16 @@ hieradata/common.yaml con i parametri comuni
 
 
 rabbit utilizza gli host name e non gli ip, per cui dobbiamo configurare /etc/hosts con i nomi per la 34 in modo da poter utilizzare quelli
+
+
+collassiamo tutto sulla rete 7 per ceph, che pero' ha nomi ocp-osd e non dfs-osd
+
+Nota controllare cosa vuol dire connettivita' via proxy
+
+
+Utilizziamo gpt su tutti i dischi e il jurnal (uso gdisk e xfsprogs) mkf.xfs 
+
+:set bg=dark
+
+
+la 32 diventa pubblica/management  a parte rabbit che sta sulla 34
